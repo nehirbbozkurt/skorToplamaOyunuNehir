@@ -1,0 +1,1377 @@
+--- OTURUM ACILDI: 14.03.2026 14:40:08 | Oyuncu: beyza ---
+UPDATE -> itemSpawned x=28 isHazard=False
+OBJECT_MOVE -> id=0 newY=1
+OBJECT_MOVE -> id=0 newY=2
+OBJECT_MOVE -> id=0 newY=3
+OBJECT_MOVE -> id=0 newY=4
+OBJECT_MOVE -> id=0 newY=5
+UPDATE -> itemSpawned x=33 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=6
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=RightArrow playerX=18 playerY=17
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=8
+INPUT -> key=RightArrow playerX=19 playerY=17
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=RightArrow playerX=20 playerY=17
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=RightArrow playerX=21 playerY=17
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=RightArrow playerX=22 playerY=17
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=RightArrow playerX=23 playerY=17
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=RightArrow playerX=24 playerY=17
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=RightArrow playerX=25 playerY=17
+UPDATE -> itemSpawned x=32 isHazard=True
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=26 playerY=17
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=27 playerY=17
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=28 playerY=17
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=29 playerY=17
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=RightArrow playerX=30 playerY=17
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=31 playerY=17
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=32 playerY=17
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=RightArrow playerX=33 playerY=17
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=34 playerY=17
+INPUT -> key=RightArrow playerX=34 playerY=17
+INPUT -> key=LeftArrow playerX=33 playerY=17
+UPDATE -> itemSpawned x=29 isHazard=True
+OBJECT_MOVE -> id=0 newY=1
+OBJECT_MOVE -> id=0 newY=2
+INPUT -> key=LeftArrow playerX=32 playerY=17
+OBJECT_MOVE -> id=0 newY=3
+OBJECT_MOVE -> id=0 newY=4
+OBJECT_MOVE -> id=0 newY=5
+INPUT -> key=RightArrow playerX=33 playerY=17
+OBJECT_MOVE -> id=0 newY=6
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=0 newY=9
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=0 newY=11
+UPDATE -> itemSpawned x=0 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=13
+UPDATE -> itemSpawned x=23 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=14
+UPDATE -> itemSpawned x=16 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=33 playerY=17
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=9
+UPDATE -> itemSpawned x=5 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=10
+UPDATE -> itemSpawned x=5 isHazard=True
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=LeftArrow playerX=32 playerY=17
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=LeftArrow playerX=31 playerY=17
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=30 playerY=17
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=LeftArrow playerX=29 playerY=17
+UPDATE -> itemSpawned x=11 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=28 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=27 playerY=17
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=26 playerY=17
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=25 playerY=17
+UPDATE -> itemSpawned x=11 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=24 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=23 playerY=17
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=22 playerY=17
+UPDATE -> itemSpawned x=10 isHazard=False
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=21 playerY=17
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=LeftArrow playerX=20 playerY=17
+UPDATE -> itemSpawned x=33 isHazard=True
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=19 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=18 playerY=17
+UPDATE -> itemSpawned x=28 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=17 playerY=17
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=16 playerY=17
+UPDATE -> itemSpawned x=18 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=15 playerY=17
+UPDATE -> itemSpawned x=30 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=14 playerY=17
+UPDATE -> itemSpawned x=12 isHazard=False
+OBJECT_MOVE -> id=7 newY=1
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=13 playerY=17
+OBJECT_MOVE -> id=7 newY=2
+OBJECT_MOVE -> id=6 newY=3
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=12 playerY=17
+OBJECT_MOVE -> id=7 newY=3
+OBJECT_MOVE -> id=6 newY=4
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=11 playerY=17
+OBJECT_MOVE -> id=6 newY=4
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=10 playerY=17
+OBJECT_MOVE -> id=6 newY=5
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=9 playerY=17
+OBJECT_MOVE -> id=6 newY=6
+OBJECT_MOVE -> id=5 newY=7
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=8 playerY=17
+OBJECT_MOVE -> id=6 newY=7
+OBJECT_MOVE -> id=5 newY=8
+OBJECT_MOVE -> id=4 newY=9
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=7 playerY=17
+OBJECT_MOVE -> id=5 newY=8
+OBJECT_MOVE -> id=4 newY=9
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=6 playerY=17
+OBJECT_MOVE -> id=5 newY=9
+OBJECT_MOVE -> id=4 newY=10
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=5 playerY=17
+OBJECT_MOVE -> id=5 newY=10
+OBJECT_MOVE -> id=4 newY=11
+OBJECT_MOVE -> id=3 newY=12
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=4 playerY=17
+UPDATE -> itemSpawned x=7 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=11
+OBJECT_MOVE -> id=3 newY=12
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=5 playerY=17
+UPDATE -> itemSpawned x=5 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=12
+OBJECT_MOVE -> id=3 newY=13
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=6 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=13
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=7 playerY=17
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=14
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=8 playerY=17
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=9 playerY=17
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=16
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=10 playerY=17
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=11 playerY=17
+UPDATE -> itemSpawned x=5 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=12 playerY=17
+UPDATE -> itemSpawned x=26 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=RightArrow playerX=13 playerY=17
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=LeftArrow playerX=12 playerY=17
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=LeftArrow playerX=11 playerY=17
+UPDATE -> itemSpawned x=19 isHazard=False
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=LeftArrow playerX=10 playerY=17
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=LeftArrow playerX=9 playerY=17
+UPDATE -> itemSpawned x=18 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=13 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=8 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=LeftArrow playerX=7 playerY=17
+UPDATE -> itemSpawned x=10 isHazard=True
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=6 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+UPDATE -> itemSpawned x=9 isHazard=True
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=5 playerY=17
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=6 playerY=17
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=7 playerY=17
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=8 playerY=17
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=9 playerY=17
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=10 playerY=17
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=11 playerY=17
+UPDATE -> itemSpawned x=6 isHazard=True
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=12 playerY=17
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=13 playerY=17
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=14 playerY=17
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=15 playerY=17
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=16 playerY=17
+OBJECT_MOVE -> id=0 newY=6
+INPUT -> key=RightArrow playerX=17 playerY=17
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=RightArrow playerX=18 playerY=17
+OBJECT_MOVE -> id=0 newY=8
+INPUT -> key=RightArrow playerX=19 playerY=17
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=LeftArrow playerX=18 playerY=17
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=0 newY=11
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=0 newY=14
+UPDATE -> itemSpawned x=34 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=23 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=19 playerY=17
+UPDATE -> itemSpawned x=33 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=5
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=6
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=RightArrow playerX=20 playerY=17
+UPDATE -> itemSpawned x=34 isHazard=True
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=RightArrow playerX=21 playerY=17
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=11
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=RightArrow playerX=22 playerY=17
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=23 playerY=17
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+UPDATE -> itemSpawned x=15 isHazard=True
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Yildiz toplandi! score=10
+SPEED_UP -> delay=146
+UPDATE -> itemSpawned x=5 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=22 playerY=17
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=32 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=7
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=9
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=10
+UPDATE -> itemSpawned x=24 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=11
+UPDATE -> itemSpawned x=11 isHazard=False
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+UPDATE -> itemSpawned x=2 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+UPDATE -> itemSpawned x=0 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=23 playerY=17
+UPDATE -> itemSpawned x=4 isHazard=False
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=RightArrow playerX=24 playerY=17
+UPDATE -> itemSpawned x=6 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=18
+UPDATE -> itemSpawned x=27 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=6 newY=3
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+UPDATE -> itemSpawned x=7 isHazard=False
+OBJECT_MOVE -> id=7 newY=1
+OBJECT_MOVE -> id=6 newY=4
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Yildiz toplandi! score=20
+SPEED_UP -> delay=142
+UPDATE -> itemSpawned x=33 isHazard=False
+OBJECT_MOVE -> id=7 newY=1
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=27 isHazard=False
+OBJECT_MOVE -> id=8 newY=1
+OBJECT_MOVE -> id=7 newY=2
+OBJECT_MOVE -> id=6 newY=3
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=25 playerY=17
+OBJECT_MOVE -> id=7 newY=2
+OBJECT_MOVE -> id=6 newY=3
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=7 newY=3
+OBJECT_MOVE -> id=6 newY=4
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=7 newY=4
+OBJECT_MOVE -> id=6 newY=5
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=9
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=26 playerY=17
+OBJECT_MOVE -> id=6 newY=5
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=6 newY=6
+OBJECT_MOVE -> id=5 newY=7
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=27 playerY=17
+OBJECT_MOVE -> id=6 newY=7
+OBJECT_MOVE -> id=5 newY=8
+OBJECT_MOVE -> id=4 newY=9
+OBJECT_MOVE -> id=3 newY=12
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=6 newY=8
+OBJECT_MOVE -> id=5 newY=9
+OBJECT_MOVE -> id=4 newY=10
+OBJECT_MOVE -> id=3 newY=13
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=5 newY=9
+OBJECT_MOVE -> id=4 newY=10
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=5 newY=10
+OBJECT_MOVE -> id=4 newY=11
+OBJECT_MOVE -> id=3 newY=12
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=4 newY=11
+OBJECT_MOVE -> id=3 newY=12
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=4 newY=12
+OBJECT_MOVE -> id=3 newY=13
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=17
+COLLISION -> Yildiz toplandi! score=30
+SPEED_UP -> delay=138
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=13 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=16
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=17
+COLLISION -> Yildiz toplandi! score=40
+SPEED_UP -> delay=134
+OBJECT_MOVE -> id=0 newY=18
+UPDATE -> itemSpawned x=34 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=3
+UPDATE -> itemSpawned x=6 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=4
+INPUT -> key=LeftArrow playerX=26 playerY=17
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=5
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=6
+INPUT -> key=RightArrow playerX=27 playerY=17
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=7
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=8
+INPUT -> key=RightArrow playerX=28 playerY=17
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=9
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=RightArrow playerX=29 playerY=17
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=RightArrow playerX=30 playerY=17
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=RightArrow playerX=31 playerY=17
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=RightArrow playerX=32 playerY=17
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=33 playerY=17
+UPDATE -> itemSpawned x=28 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+UPDATE -> itemSpawned x=21 isHazard=False
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=34 playerY=17
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Yildiz toplandi! score=50
+SPEED_UP -> delay=130
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=34 isHazard=True
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=LeftArrow playerX=33 playerY=17
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=9
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=11
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=LeftArrow playerX=32 playerY=17
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=31 playerY=17
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=LeftArrow playerX=30 playerY=17
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=0 newY=18
+UPDATE -> itemSpawned x=1 isHazard=False
+OBJECT_MOVE -> id=0 newY=1
+OBJECT_MOVE -> id=0 newY=2
+UPDATE -> itemSpawned x=13 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=3
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=4
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=5
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=6
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=7
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=9
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=LeftArrow playerX=29 playerY=17
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=11
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=13
+UPDATE -> itemSpawned x=19 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=28 playerY=17
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=27 playerY=17
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=LeftArrow playerX=26 playerY=17
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=LeftArrow playerX=25 playerY=17
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=LeftArrow playerX=24 playerY=17
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=LeftArrow playerX=23 playerY=17
+UPDATE -> itemSpawned x=13 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=22 playerY=17
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=LeftArrow playerX=21 playerY=17
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=17
+INPUT -> key=LeftArrow playerX=20 playerY=17
+UPDATE -> itemSpawned x=3 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=LeftArrow playerX=19 playerY=17
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=7
+INPUT -> key=LeftArrow playerX=18 playerY=17
+UPDATE -> itemSpawned x=19 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=8
+INPUT -> key=LeftArrow playerX=17 playerY=17
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=9
+INPUT -> key=LeftArrow playerX=16 playerY=17
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=10
+INPUT -> key=LeftArrow playerX=15 playerY=17
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=LeftArrow playerX=14 playerY=17
+UPDATE -> itemSpawned x=11 isHazard=False
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=LeftArrow playerX=13 playerY=17
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=12 playerY=17
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=LeftArrow playerX=11 playerY=17
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=7 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Yildiz toplandi! score=60
+SPEED_UP -> delay=126
+INPUT -> key=LeftArrow playerX=10 playerY=17
+OBJECT_MOVE -> id=0 newY=5
+OBJECT_MOVE -> id=0 newY=6
+INPUT -> key=LeftArrow playerX=9 playerY=17
+OBJECT_MOVE -> id=0 newY=7
+OBJECT_MOVE -> id=0 newY=8
+OBJECT_MOVE -> id=0 newY=9
+UPDATE -> itemSpawned x=18 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=LeftArrow playerX=8 playerY=17
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=13
+INPUT -> key=LeftArrow playerX=7 playerY=17
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=16
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Yildiz toplandi! score=70
+SPEED_UP -> delay=122
+UPDATE -> itemSpawned x=19 isHazard=False
+OBJECT_MOVE -> id=1 newY=1
+OBJECT_MOVE -> id=0 newY=9
+UPDATE -> itemSpawned x=1 isHazard=False
+OBJECT_MOVE -> id=2 newY=1
+OBJECT_MOVE -> id=1 newY=2
+OBJECT_MOVE -> id=0 newY=10
+OBJECT_MOVE -> id=2 newY=2
+OBJECT_MOVE -> id=1 newY=3
+OBJECT_MOVE -> id=0 newY=11
+INPUT -> key=RightArrow playerX=8 playerY=17
+UPDATE -> itemSpawned x=15 isHazard=True
+OBJECT_MOVE -> id=3 newY=1
+OBJECT_MOVE -> id=2 newY=3
+OBJECT_MOVE -> id=1 newY=4
+OBJECT_MOVE -> id=0 newY=12
+OBJECT_MOVE -> id=3 newY=2
+OBJECT_MOVE -> id=2 newY=4
+OBJECT_MOVE -> id=1 newY=5
+OBJECT_MOVE -> id=0 newY=13
+OBJECT_MOVE -> id=3 newY=3
+OBJECT_MOVE -> id=2 newY=5
+OBJECT_MOVE -> id=1 newY=6
+OBJECT_MOVE -> id=0 newY=14
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=6
+OBJECT_MOVE -> id=1 newY=7
+OBJECT_MOVE -> id=0 newY=15
+INPUT -> key=RightArrow playerX=9 playerY=17
+UPDATE -> itemSpawned x=5 isHazard=True
+OBJECT_MOVE -> id=4 newY=1
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=7
+OBJECT_MOVE -> id=1 newY=8
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=10 playerY=17
+UPDATE -> itemSpawned x=16 isHazard=True
+OBJECT_MOVE -> id=5 newY=1
+OBJECT_MOVE -> id=4 newY=2
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=9
+OBJECT_MOVE -> id=0 newY=17
+UPDATE -> itemSpawned x=14 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=11 playerY=17
+OBJECT_MOVE -> id=5 newY=2
+OBJECT_MOVE -> id=4 newY=3
+OBJECT_MOVE -> id=3 newY=4
+OBJECT_MOVE -> id=2 newY=8
+OBJECT_MOVE -> id=1 newY=10
+OBJECT_MOVE -> id=0 newY=11
+OBJECT_MOVE -> id=5 newY=3
+OBJECT_MOVE -> id=4 newY=4
+OBJECT_MOVE -> id=3 newY=5
+OBJECT_MOVE -> id=2 newY=9
+OBJECT_MOVE -> id=1 newY=11
+OBJECT_MOVE -> id=0 newY=12
+INPUT -> key=RightArrow playerX=12 playerY=17
+OBJECT_MOVE -> id=5 newY=4
+OBJECT_MOVE -> id=4 newY=5
+OBJECT_MOVE -> id=3 newY=6
+OBJECT_MOVE -> id=2 newY=10
+OBJECT_MOVE -> id=1 newY=12
+OBJECT_MOVE -> id=0 newY=13
+UPDATE -> itemSpawned x=6 isHazard=False
+OBJECT_MOVE -> id=6 newY=1
+OBJECT_MOVE -> id=5 newY=5
+OBJECT_MOVE -> id=4 newY=6
+OBJECT_MOVE -> id=3 newY=7
+OBJECT_MOVE -> id=2 newY=11
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=14
+INPUT -> key=RightArrow playerX=13 playerY=17
+OBJECT_MOVE -> id=6 newY=2
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=8
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=14
+OBJECT_MOVE -> id=0 newY=15
+OBJECT_MOVE -> id=6 newY=3
+OBJECT_MOVE -> id=5 newY=7
+OBJECT_MOVE -> id=4 newY=8
+OBJECT_MOVE -> id=3 newY=9
+OBJECT_MOVE -> id=2 newY=13
+OBJECT_MOVE -> id=1 newY=15
+OBJECT_MOVE -> id=0 newY=16
+INPUT -> key=RightArrow playerX=14 playerY=17
+OBJECT_MOVE -> id=6 newY=4
+OBJECT_MOVE -> id=5 newY=8
+OBJECT_MOVE -> id=4 newY=9
+OBJECT_MOVE -> id=3 newY=10
+OBJECT_MOVE -> id=2 newY=14
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=17
+OBJECT_MOVE -> id=6 newY=5
+OBJECT_MOVE -> id=5 newY=9
+OBJECT_MOVE -> id=4 newY=10
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=15
+OBJECT_MOVE -> id=1 newY=17
+OBJECT_MOVE -> id=0 newY=18
+INPUT -> key=RightArrow playerX=15 playerY=17
+OBJECT_MOVE -> id=5 newY=6
+OBJECT_MOVE -> id=4 newY=10
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=16
+OBJECT_MOVE -> id=0 newY=18
+OBJECT_MOVE -> id=4 newY=7
+OBJECT_MOVE -> id=3 newY=11
+OBJECT_MOVE -> id=2 newY=12
+OBJECT_MOVE -> id=1 newY=13
+OBJECT_MOVE -> id=0 newY=17
+COLLISION -> Engel carpti!
+GAME_OVER -> finalScore=70
